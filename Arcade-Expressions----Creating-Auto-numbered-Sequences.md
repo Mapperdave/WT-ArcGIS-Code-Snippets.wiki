@@ -1,35 +1,35 @@
 # Creating Auto numbered Sequences:
 
 ## Table of Contents
-> ### <details><summary>[Function Definitions](https://github.com/Mapperdave/WT-ArcGIS-Code-Snippets/wiki/Arcade-Expressions----Creating-Auto-numbered-Sequences/_edit#function-definitions-1)</summary>
-<p> 
-
-[Logical Arcade Function: _IIF_](https://github.com/Mapperdave/WT-ArcGIS-Code-Snippets/wiki/Arcade-Expressions---Creating-Auto-numbered-Sequences/_edit#logical-arcade-function-iif)
-
-</p>
-</details>
-
-> * ### [Creating Auto numbered Sequences]()
+> ### <details><summary>[Function Definitions](https://github.com/Mapperdave/WT-ArcGIS-Code-Snippets/wiki/Arcade-Expressions----Creating-Auto-numbered-Sequences/_edit#function-definitions-1)</summary><ul><li>[Logical Arcade Function: _IIF_](https://github.com/Mapperdave/WT-ArcGIS-Code-Snippets/wiki/Arcade-Expressions----Creating-Auto-numbered-Sequences/_edit#logical-arcade-function-iif)</li><li>[Data Arcade Function: _FeatureSetByName_](https://github.com/Mapperdave/WT-ArcGIS-Code-Snippets/wiki/Arcade-Expressions----Creating-Auto-numbered-Sequences/_edit#data-arcade-function-featuresetbyname)</li></ul></details>
+> ### [Creating Auto numbered Sequences](https://github.com/Mapperdave/WT-ArcGIS-Code-Snippets/wiki/Arcade-Expressions----Creating-Auto-numbered-Sequences/_edit#creating-auto-numbered-sequences-2)
 
 ***
 ## Function Definitions
 
 ### Logical Arcade Function: _IIF_
 * **Function:** [IIF](https://developers.arcgis.com/arcade/function-reference/logical_functions/#iif)
-* **Model:** IIf(condition, trueValue, falseValue) -> [Any](https://developers.arcgis.com/arcade/guide/types/#any)
+* **Model:** IIf(condition, trueValue, falseValue) -> Data Type: [Any](https://developers.arcgis.com/arcade/guide/types/#any)
 
 **Description:** Returns a given value if a conditional expression evaluates to ```true```, and returns an alternate value if that condition evaluates to ```false```.
 
 **Parameters:**
 
-**condition:** [Boolean](https://developers.arcgis.com/arcade/guide/types/#boolean) - A logical expression that must evaluate to ```true``` or ```false```.
+<ul><li>condition</li>
 
-**trueValue:** [Any](https://developers.arcgis.com/arcade/guide/types/#any) - The value to return if the ```condition``` evaluates to ```true```. This may be a value of any type.
+Data Type: [Boolean](https://developers.arcgis.com/arcade/guide/types/#boolean) - A logical expression that must evaluate to ```true``` or ```false```.
 
-**falseValue:** [Any](https://developers.arcgis.com/arcade/guide/types/#any) - The value to return if the ```condition``` evaluates to ```false```. This may be a value of any type.
+<li>trueValue</li>
 
-**Return value:** [Any](https://developers.arcgis.com/arcade/guide/types/#any)
-If ```condition``` is ```true```, then the ```trueValue``` is returned. Otherwise, the value of ```falseValue``` is returned.
+Data Type: [Any](https://developers.arcgis.com/arcade/guide/types/#any) - The value to return if the ```condition``` evaluates to ```true```. This may be a value of any type.
+
+<li>falseValue</li>
+
+Data Type: [Any](https://developers.arcgis.com/arcade/guide/types/#any) - The value to return if the ```condition``` evaluates to ```false```. This may be a value of any type.
+
+<li>Return value</li>
+
+Data Type: [Any](https://developers.arcgis.com/arcade/guide/types/#any) If ```condition``` is ```true```, then the ```trueValue``` is returned. Otherwise, the value of ```falseValue``` is returned.</ul>
 
 **Example**
 ```
@@ -39,9 +39,10 @@ var population = $feature.POP_2007;
 IIf(population < 1000000, 'below', 'above');
 ```
 
+
 ### Data Arcade Function: _FeatureSetByName_
 * **Function:** [FeatureSetByName](https://developers.arcgis.com/arcade/function-reference/data_functions/#featuresetbyname)
-* **Model:** FeatureSetByName(featureSetCollection, title, fields?, includeGeometry?) -> [FeatureSet](https://developers.arcgis.com/arcade/guide/types/#featureset)
+* **Model:** FeatureSetByName(featureSetCollection, title, fields?, includeGeometry?) -> Data Type: [FeatureSet](https://developers.arcgis.com/arcade/guide/types/#featureset)
 
 [Since version 1.5](https://developers.arcgis.com/arcade/guide/version-matrix/)
 
@@ -51,15 +52,25 @@ IIf(population < 1000000, 'below', 'above');
 
 **Parameters:**
 
-**featureSetCollection:** [FeatureSetCollection](https://developers.arcgis.com/arcade/guide/types/#featuresetcollection) - The map or feature service containing one or more layers from which to create a FeatureSet. Typically, this value is the ```$map``` or ```$datastore``` global.
+<ul><li>featureSetCollection</li>
 
-**title:** [Text](https://developers.arcgis.com/arcade/guide/types/#text) - The title of the layer within the given ```map```. This layer must be created from a feature service; feature collections are not supported. _Please note that this value must be a string literal._
+Data Type: [FeatureSetCollection](https://developers.arcgis.com/arcade/guide/types/#featuresetcollection) - The map or feature service containing one or more layers from which to create a FeatureSet. Typically, this value is the ```$map``` or ```$datastore``` global.
 
-**fields (Optional):** [Array](https://developers.arcgis.com/arcade/guide/types/#array)<[Text](https://developers.arcgis.com/arcade/guide/types/#text)> - The fields to include in the FeatureSet. By default, all fields are included. To request all fields in the layer, set this value to ```['*']```. Limiting the number of fields improves the performance of the script.
+<li>title</li> 
 
-**includeGeometry (Optional):** [Boolean](https://developers.arcgis.com/arcade/guide/types/#boolean) - Indicates whether to include the geometry in the features. By default, this is ```true```. For performance reasons, you should only request the geometry if necessary, such as for use in geometry functions.
+Data Type: [Text](https://developers.arcgis.com/arcade/guide/types/#text) - The title of the layer within the given ```map```. This layer must be created from a feature service; feature collections are not supported. _Please note that this value must be a string literal._
 
-**Return value:** [FeatureSet](https://developers.arcgis.com/arcade/guide/types/#featureset)
+<li>fields (Optional)</li> 
+
+Data Type: [Array](https://developers.arcgis.com/arcade/guide/types/#array)<[Text](https://developers.arcgis.com/arcade/guide/types/#text)> - The fields to include in the FeatureSet. By default, all fields are included. To request all fields in the layer, set this value to ```['*']```. Limiting the number of fields improves the performance of the script.
+
+<li>includeGeometry (Optional)</li> 
+
+Data Type: [Boolean](https://developers.arcgis.com/arcade/guide/types/#boolean) - Indicates whether to include the geometry in the features. By default, this is ```true```. For performance reasons, you should only request the geometry if necessary, such as for use in geometry functions.
+
+<li>Return value</li> 
+
+Data Type: [FeatureSet](https://developers.arcgis.com/arcade/guide/types/#featureset)</ul>
 
 **Example**
 Returns the number of features in the layer with the title 'Bike routes' in the given map.
