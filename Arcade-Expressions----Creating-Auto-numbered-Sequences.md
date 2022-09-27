@@ -5,8 +5,8 @@
 > ### [Creating Auto numbered Sequences](https://github.com/Mapperdave/WT-ArcGIS-Code-Snippets/wiki/Arcade-Expressions----Creating-Auto-numbered-Sequences/_edit#creating-auto-numbered-sequences-2)
 
 ***
-## Function Definitions
 
+## Function Definitions <p align="right">[^Top](https://github.com/Mapperdave/WT-ArcGIS-Code-Snippets/wiki/Arcade-Expressions----Creating-Auto-numbered-Sequences/_edit#creating-auto-numbered-sequences)</p>
 ### Logical Arcade Function: _IIF_
 * **Function:** [IIF](https://developers.arcgis.com/arcade/function-reference/logical_functions/#iif)
 * **Model:** IIf(condition, trueValue, falseValue) -> Data Type: [Any](https://developers.arcgis.com/arcade/guide/types/#any)
@@ -39,6 +39,7 @@ var population = $feature.POP_2007;
 IIf(population < 1000000, 'below', 'above');
 ```
 
+***
 
 ### Data Arcade Function: _FeatureSetByName_
 * **Function:** [FeatureSetByName](https://developers.arcgis.com/arcade/function-reference/data_functions/#featuresetbyname)
@@ -79,7 +80,9 @@ var features = FeatureSetByName($map,'Bike routes', ['*'], true);
 Count(features);
 ```
 
-## Creating Auto numbered Sequences
+***
+
+## Creating Auto numbered Sequences <p align="right">[^Top](https://github.com/Mapperdave/WT-ArcGIS-Code-Snippets/wiki/Arcade-Expressions----Creating-Auto-numbered-Sequences/_edit#creating-auto-numbered-sequences)</p>
 
 ### Data Model:
 
