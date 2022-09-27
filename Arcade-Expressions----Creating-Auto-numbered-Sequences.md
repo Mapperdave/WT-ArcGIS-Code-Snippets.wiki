@@ -86,9 +86,23 @@ Count(features);
 
 ### Data Model:
 
-// Determine if the entire data set is empty or not; if so start at 1
+// The Overall function is **IIf**(**[condition]**, **[trueValue]**, **[falseValue]**) -> [Any](https://developers.arcgis.com/arcade/guide/types/#any)
 
-IIF(IsEmpty(FeatureSetByName($datastore,"LandUseViolations")),"1",IIF(IsEmpty($feature["Case_Docket"]),Sum(MAX(FeatureSetByName($datastore,"LandUseViolations"),"Case_Docket")+1),$Feature["Case_Docket"]))
+<ul><li>// Begin with:</li>
+
+```IIF(```
+
+<li>// **[condition]** Statement: determine if the entire layer is empty or not;</li>
+
+```IsEmpty(FeatureSetByName($datastore,"_**[insert layer name]**_")),```
+
+<li>// **[trueValue]** Value: set "layer is empty" values to "1";</li>
+
+```"1",```
+
+<li>// **[falseValue]** Value: This is actually another IIF Function;</li>
+
+IIF(IsEmpty($feature["**[insert sequence field]**"]),Sum(MAX(FeatureSetByName($datastore,"LandUseViolations"),"Case_Docket")+1),$Feature["Case_Docket"]))
 
 
 ### Working Code:
