@@ -6,7 +6,7 @@
 
 ***
 
-## Function Definitions <p align="right">[^Top](https://github.com/Mapperdave/WT-ArcGIS-Code-Snippets/wiki/Arcade-Expressions----Creating-Auto-numbered-Sequences/_edit#creating-auto-numbered-sequences)</p>
+## Function Definitions <p align="right">[^Top](https://github.com/Mapperdave/WT-ArcGIS-Code-Snippets/wiki/Arcade-Expressions----Creating-Auto-numbered-Sequences#creating-auto-numbered-sequences)</p>
 ### Logical Arcade Function: _IIF_
 * **Function:** [IIF](https://developers.arcgis.com/arcade/function-reference/logical_functions/#iif)
 * **Model:** IIf(condition, trueValue, falseValue) -> Data Type: [Any](https://developers.arcgis.com/arcade/guide/types/#any)
@@ -82,7 +82,7 @@ Count(features);
 
 ***
 
-## Creating Auto numbered Sequences <p align="right">[^Top](https://github.com/Mapperdave/WT-ArcGIS-Code-Snippets/wiki/Arcade-Expressions----Creating-Auto-numbered-Sequences/_edit#creating-auto-numbered-sequences)</p>
+## Creating Auto numbered Sequences <p align="right">[^Top](https://github.com/Mapperdave/WT-ArcGIS-Code-Snippets/wiki/Arcade-Expressions----Creating-Auto-numbered-Sequences#creating-auto-numbered-sequences)</p>
 
 ### Data Model:
 
