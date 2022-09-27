@@ -1,7 +1,14 @@
 # Creating Auto numbered Sequences:
 
 ## Table of Contents
-> * ### [Function Definitions]()
+> ### <details><summary>[Function Definitions](https://github.com/Mapperdave/WT-ArcGIS-Code-Snippets/wiki/Arcade-Expressions----Creating-Auto-numbered-Sequences/_edit#function-definitions-1)</summary>
+<p> 
+
+[Logical Arcade Function: _IIF_](https://github.com/Mapperdave/WT-ArcGIS-Code-Snippets/wiki/Arcade-Expressions---Creating-Auto-numbered-Sequences/_edit#logical-arcade-function-iif)
+
+</p>
+</details>
+
 > * ### [Creating Auto numbered Sequences]()
 
 ***
