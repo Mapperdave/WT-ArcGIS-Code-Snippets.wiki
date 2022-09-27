@@ -2,7 +2,7 @@
 
 ## Table of Contents
 > ### <details><summary>[Function Definitions](https://github.com/Mapperdave/WT-ArcGIS-Code-Snippets/wiki/Arcade-Expressions----Creating-Auto-numbered-Sequences/#function-definitions-1)</summary><ul><li>[Logical Arcade Function: _IIF_](https://github.com/Mapperdave/WT-ArcGIS-Code-Snippets/wiki/Arcade-Expressions----Creating-Auto-numbered-Sequences/#logical-arcade-function-iif)</li><li>[Data Arcade Function: _FeatureSetByName_](https://github.com/Mapperdave/WT-ArcGIS-Code-Snippets/wiki/Arcade-Expressions----Creating-Auto-numbered-Sequences/#data-arcade-function-featuresetbyname)</li></ul></details>
-> ### [Creating Auto numbered Sequences](https://github.com/Mapperdave/WT-ArcGIS-Code-Snippets/wiki/Arcade-Expressions----Creating-Auto-numbered-Sequences/#creating-auto-numbered-sequences-2)
+> ### [Creating Auto numbered Sequences](https://github.com/Mapperdave/WT-ArcGIS-Code-Snippets/wiki/Arcade-Expressions----Creating-Auto-numbered-Sequences/#creating-auto-numbered-sequences-)
 
 ***
 
