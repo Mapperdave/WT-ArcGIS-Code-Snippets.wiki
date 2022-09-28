@@ -9,7 +9,7 @@
 ## Function Definitions <p align="right">[^Top](https://github.com/Mapperdave/WT-ArcGIS-Code-Snippets/wiki/Arcade-Expressions----Creating-Auto-numbered-Sequences#creating-auto-numbered-sequences)</p>
 ### Logical Arcade Function: _IIF_
 * **Function:** [IIF](https://developers.arcgis.com/arcade/function-reference/logical_functions/#iif)
-* **Model:** IIf(condition, trueValue, falseValue) -> Data Type: [Any](https://developers.arcgis.com/arcade/guide/types/#any)
+* **Model:** ```IIf``` ( ```condition``` , ```trueValue``` , ```falseValue``` ) -> Data Type: [Any](https://developers.arcgis.com/arcade/guide/types/#any)
 
 **Description:** Returns a given value if a conditional expression evaluates to ```true```, and returns an alternate value if that condition evaluates to ```false```.
 
@@ -43,7 +43,7 @@ IIf(population < 1000000, 'below', 'above');
 
 ### Data Arcade Function: _FeatureSetByName_
 * **Function:** [FeatureSetByName](https://developers.arcgis.com/arcade/function-reference/data_functions/#featuresetbyname)
-* **Model:** FeatureSetByName(featureSetCollection, title, fields?, includeGeometry?) -> Data Type: [FeatureSet](https://developers.arcgis.com/arcade/guide/types/#featureset)
+* **Model:** ```FeatureSetByName``` ( ```featureSetCollection``` , ```title``` , ```fields?``` , ```includeGeometry?``` ) -> Data Type: [FeatureSet](https://developers.arcgis.com/arcade/guide/types/#featureset)
 
 [Since version 1.5](https://developers.arcgis.com/arcade/guide/version-matrix/)
 
@@ -86,21 +86,21 @@ Count(features);
 
 ### Data Model:
 
-// The Overall function is ```IIf```( ```[condition]``` , ```[trueValue]``` , ```[falseValue]``` ) -> [Any](https://developers.arcgis.com/arcade/guide/types/#any)
+// The Overall function is ```IIf```( ```condition``` , ```trueValue``` , ```falseValue``` ) -> [Any](https://developers.arcgis.com/arcade/guide/types/#any)
 
 <ul><li>// Begin with:</li>
 
-```IIF(```
+```IIF``` (
 
-<li>// [condition] Statement: determine if the entire layer is empty or not;</li>
+<li>// condition Statement: determine if the entire layer is empty or not;</li>
 
-```IsEmpty(FeatureSetByName($datastore,"_**[insert layer name]**_")),```
+```IsEmpty``` ( ```FeatureSetByName``` ( ```$datastore``` ," ```insert layer name``` ")),
 
-<li>// [trueValue] Value: set "layer is empty" values to "1";</li>
+<li>// trueValue Value: set "layer is empty" values to "1";</li>
 
 ```"1",```
 
-<li>// [falseValue] Value: This is actually another IIF Function;</li>
+<li>// falseValue Value: This is actually another IIF Function;</li>
 
 IIF(IsEmpty($feature["**[insert sequence field]**"]),Sum(MAX(FeatureSetByName($datastore,"LandUseViolations"),"Case_Docket")+1),$Feature["Case_Docket"]))
 
