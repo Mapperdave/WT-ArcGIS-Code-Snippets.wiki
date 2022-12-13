@@ -3,4 +3,4 @@
 ## Examples
 * ### [Arcade Expressions - Fetching Parcel Information](https://github.com/Mapperdave/WT-ArcGIS-Code-Snippets/wiki/Arcade-Expression---Fetching-Parcel-Information)
 * ### [Arcade Expressions - Creating Auto-numbered Sequences](https://github.com/Mapperdave/WT-ArcGIS-Code-Snippets/wiki/Arcade-Expressions----Creating-Auto-numbered-Sequences)
-* ### [Arcade Expressions - Update a Point Field Based on Enclosing Polygon](https://github.com/Mapperdave/WT-ArcGIS-Code-Snippets/wiki/Arcade-Expressions---Update-a-point-field-based-on-enclosing-polygon)
+* ### [Arcade Expressions - Update a Point Field Based on Enclosing Polygon](https://github.com/Mapperdave/WT-ArcGIS-Code-Snippets/wiki/Arcade-Expressions---Update-a-point-field-based-on-enclosing-polygon.)
