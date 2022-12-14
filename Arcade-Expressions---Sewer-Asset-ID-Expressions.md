@@ -45,6 +45,35 @@
     return $feature.idindex
     }
 ## Manhole-AssetID
+### Code Snippet:
+    if ($editContext.editType == "INSERT") {
+        //code if the edit is an insert
+        //PREFIX INFO
+    var zones = FeatureSetByName($datastore,"Service Territory",["*"],true)
+    var intersectingZones = Intersects(zones,Geometry($feature))
+    var matchedZone = First(intersectingZones)
+    var prefix = IIF(IsEmpty(matchedZone), null, matchedZone.AssetIDPrefix);
+
+        //INDEX INFO
+    var fullfeatureset = Getfeatureset($feature);
+    var featuresinshed = Intersects(fullfeatureset, matchedzone)
+    var countpoints = Count(featuresinshed)
+    var index = Sum((countpoints)+1)
+
+        //ASSETID INFO
+
+    return iif(IsEmpty($Feature["assetid"]),"ERROR","MH-" + prefix + "-" + index)
+    
+    } else if ($editContext.editType == "UPDATE") {
+        //code if the edit is an update
+    return $feature.assetid
+    } else if ($editContext.editType == "DELETE") {
+        //code if the edit is a delete 
+    return $feature.assetid
+    } else if ($editContext.editType == "NA") {
+        //code when edit type is not applicable, for example batch calculation or validation rules
+    return $feature.assetid
+    }
 
 # Service Connection
 ## Service Connection-Sewershed-Prefix
