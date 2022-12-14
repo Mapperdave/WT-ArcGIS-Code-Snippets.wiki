@@ -5,6 +5,6 @@
 * ### [Arcade Expressions - Creating Auto-numbered Sequences](https://github.com/Mapperdave/WT-ArcGIS-Code-Snippets/wiki/Arcade-Expressions----Creating-Auto-numbered-Sequences)
 
 ## Sewer Layer Examples
-* ### [Arcade Expressions - Update a Point Field Based on Enclosing Polygon](https://github.com/Mapperdave/WT-ArcGIS-Code-Snippets/wiki/Arcade-Expressions---Update-a-point-field-based-on-enclosing-polygon.)
-* ### [Arcade Expressions - Counting the Total Number of Points and adding 1](https://github.com/Mapperdave/WT-ArcGIS-Code-Snippets/wiki/Arcade-Expressions----Counting-the-Total-Number-of-Points-and-adding-1)
+* ### [Arcade Expressions - Find a Manhole's Sewershed Prefix](https://github.com/Mapperdave/WT-ArcGIS-Code-Snippets/wiki/Arcade-Expressions---Find-a-Manhole's-Sewershed-Prefix)
+* ### [Arcade Expressions - Counting the Total Number of Manholes and adding 1](https://github.com/Mapperdave/WT-ArcGIS-Code-Snippets/wiki/Arcade-Expressions----Counting-the-Total-Number-of-Points-and-adding-1)
 * ### [Arcade Expressions - Creating Asset ID's from Sewershed Information](https://github.com/Mapperdave/WT-ArcGIS-Code-Snippets/wiki/Arcade-Expressions---Creating-Asset-ID's-from-Sewershed-Information)
