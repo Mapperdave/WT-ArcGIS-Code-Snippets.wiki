@@ -1418,7 +1418,7 @@
 
     var countpolygons = Count(featuresinshed)
 
-    return countpolygons
+    return sum((countpolygons)+1)
 
     } else if ($editContext.editType == "UPDATE") {
         //code if the edit is an update
@@ -1495,7 +1495,7 @@
 
     var countpolygons = Count(featuresinshed)
 
-    return countpolygons
+    return sum((countpolygons)+1)
 
     } else if ($editContext.editType == "UPDATE") {
         //code if the edit is an update
@@ -1572,7 +1572,7 @@
 
     var countpolygons = Count(featuresinshed)
 
-    return countpolygons
+    return sum((countpolygons)+1)
 
     } else if ($editContext.editType == "UPDATE") {
         //code if the edit is an update
