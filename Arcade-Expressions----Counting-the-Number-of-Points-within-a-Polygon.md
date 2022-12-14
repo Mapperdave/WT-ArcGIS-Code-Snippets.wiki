@@ -21,7 +21,7 @@ To count how many points are enclosed in a polygon in Arcade, you can use the Co
     //code if the edit is a delete 
     return $feature.idindex
     } else if ($editContext.editType == "NA") {
-    ``//code when edit type is not applicable, for example batch calculation or validation rules
+    //code when edit type is not applicable, for example batch calculation or validation rules
     return $feature.idindex
     }
 
