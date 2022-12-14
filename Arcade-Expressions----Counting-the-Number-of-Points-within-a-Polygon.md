@@ -1,4 +1,8 @@
-To count how many points are enclosed in a polygon in Arcade, you can use the Count() function in combination with the Getfeatureset() function. The Getfeatureset() function can be used to select only the points that are contained within the polygon, and the Count() function can be used to count the number of points that are returned by the Getfeatureset() function. Here is an example expression:
+This ArcGIS Arcade expression is used to generate an ID Index for a feature in a dataset. The expression checks the type of edit being performed on the feature (insert, update, delete, or not applicable) and takes different actions based on the edit type.
+
+In the case of an insert edit, the expression retrieves the full set of features in the dataset and filters it to include only those that intersect with the matched zone feature. It then counts the number of features in the zone and increments it by 1 to get the index for the current feature.
+
+In the case of an update or delete edit, the expression simply returns the ID Index of the current feature without modifying it. In the case of a not applicable edit type, the expression also returns the ID Index of the current feature without modifying it. Here is an example expression:
 
 
     if ($editContext.editType == "INSERT") {
@@ -24,7 +28,3 @@ To count how many points are enclosed in a polygon in Arcade, you can use the Co
     //code when edit type is not applicable, for example batch calculation or validation rules
     return $feature.idindex
     }
-
-In this expression, point_layer is the layer that contains the points, polygon is the polygon feature that you want to count the points within, and $feature is a reference to the current feature being evaluated (i.e. the polygon).
-
-When the expression is evaluated for each polygon feature, it will select only the points that intersect the polygon, and then return the count of those points. This will give you the number of points that are contained within each polygon.
