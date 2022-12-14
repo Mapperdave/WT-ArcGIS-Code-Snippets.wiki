@@ -4,4 +4,4 @@
 * ### [Arcade Expressions - Fetching Parcel Information](https://github.com/Mapperdave/WT-ArcGIS-Code-Snippets/wiki/Arcade-Expression---Fetching-Parcel-Information)
 * ### [Arcade Expressions - Creating Auto-numbered Sequences](https://github.com/Mapperdave/WT-ArcGIS-Code-Snippets/wiki/Arcade-Expressions----Creating-Auto-numbered-Sequences)
 * ### [Arcade Expressions - Update a Point Field Based on Enclosing Polygon](https://github.com/Mapperdave/WT-ArcGIS-Code-Snippets/wiki/Arcade-Expressions---Update-a-point-field-based-on-enclosing-polygon.)
-* ### [Arcade Expressions - Counting the Number of Points within a Polygon](https://github.com/Mapperdave/WT-ArcGIS-Code-Snippets/wiki/Arcade-Expressions----Counting-the-Number-of-Points-within-a-Polygon)
+* ### [Arcade Expressions - Counting the Total Number of Points and adding 1](https://github.com/Mapperdave/WT-ArcGIS-Code-Snippets/wiki/Arcade-Expressions----Counting-the-Total-Number-of-Points-and-adding-1)
