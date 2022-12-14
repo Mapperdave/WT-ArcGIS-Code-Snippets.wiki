@@ -122,6 +122,35 @@
     return $feature.idindex
     }
 ## Service Connection-AssetID
+### Code Snippet:
+    if ($editContext.editType == "INSERT") {
+        //code if the edit is an insert
+        //PREFIX INFO
+    var zones = FeatureSetByName($datastore,"Service Territory",["*"],true)
+    var intersectingZones = Intersects(zones,Geometry($feature))
+    var matchedZone = First(intersectingZones)
+    var prefix = IIF(IsEmpty(matchedZone), null, matchedZone.AssetIDPrefix);
+
+        //INDEX INFO
+    var fullfeatureset = Getfeatureset($feature);
+    var featuresinshed = Intersects(fullfeatureset, matchedzone)
+    var countpoints = Count(featuresinshed)
+    var index = Sum((countpoints)+1)
+
+        //ASSETID INFO
+
+    return iif(IsEmpty($Feature["assetid"]),"ERROR","CON-" + prefix + "-" + index)
+    
+    } else if ($editContext.editType == "UPDATE") {
+        //code if the edit is an update
+    return $feature.assetid
+    } else if ($editContext.editType == "DELETE") {
+        //code if the edit is a delete 
+    return $feature.assetid
+    } else if ($editContext.editType == "NA") {
+        //code when edit type is not applicable, for example batch calculation or validation rules
+    return $feature.assetid
+    }
 
 # Pump
 ## Pump-Sewershed-Prefix
@@ -170,6 +199,35 @@
     return $feature.idindex
     }
 ## Pump-AssetID
+### Code Snippet:
+    if ($editContext.editType == "INSERT") {
+        //code if the edit is an insert
+        //PREFIX INFO
+    var zones = FeatureSetByName($datastore,"Service Territory",["*"],true)
+    var intersectingZones = Intersects(zones,Geometry($feature))
+    var matchedZone = First(intersectingZones)
+    var prefix = IIF(IsEmpty(matchedZone), null, matchedZone.AssetIDPrefix);
+
+        //INDEX INFO
+    var fullfeatureset = Getfeatureset($feature);
+    var featuresinshed = Intersects(fullfeatureset, matchedzone)
+    var countpoints = Count(featuresinshed)
+    var index = Sum((countpoints)+1)
+
+        //ASSETID INFO
+
+    return iif(IsEmpty($Feature["assetid"]),"ERROR","PS-" + prefix + "-" + index)
+    
+    } else if ($editContext.editType == "UPDATE") {
+        //code if the edit is an update
+    return $feature.assetid
+    } else if ($editContext.editType == "DELETE") {
+        //code if the edit is a delete 
+    return $feature.assetid
+    } else if ($editContext.editType == "NA") {
+        //code when edit type is not applicable, for example batch calculation or validation rules
+    return $feature.assetid
+    }
 
 # Sewer Lift Station
 ## Sewer Lift Station-Sewershed-Prefix
@@ -218,6 +276,35 @@
     return $feature.idindex
     }
 ## Sewer Lift Station-AssetID
+### Code Snippet:
+    if ($editContext.editType == "INSERT") {
+        //code if the edit is an insert
+        //PREFIX INFO
+    var zones = FeatureSetByName($datastore,"Service Territory",["*"],true)
+    var intersectingZones = Intersects(zones,Geometry($feature))
+    var matchedZone = First(intersectingZones)
+    var prefix = IIF(IsEmpty(matchedZone), null, matchedZone.AssetIDPrefix);
+
+        //INDEX INFO
+    var fullfeatureset = Getfeatureset($feature);
+    var featuresinshed = Intersects(fullfeatureset, matchedzone)
+    var countpoints = Count(featuresinshed)
+    var index = Sum((countpoints)+1)
+
+        //ASSETID INFO
+
+    return iif(IsEmpty($Feature["assetid"]),"ERROR","LS-" + prefix + "-" + index)
+    
+    } else if ($editContext.editType == "UPDATE") {
+        //code if the edit is an update
+    return $feature.assetid
+    } else if ($editContext.editType == "DELETE") {
+        //code if the edit is a delete 
+    return $feature.assetid
+    } else if ($editContext.editType == "NA") {
+        //code when edit type is not applicable, for example batch calculation or validation rules
+    return $feature.assetid
+    }
 
 # Treatment
 ## Treatment-Sewershed-Prefix
@@ -266,6 +353,35 @@
     return $feature.idindex
     }
 ## Treatment-AssetID
+### Code Snippet:
+    if ($editContext.editType == "INSERT") {
+        //code if the edit is an insert
+        //PREFIX INFO
+    var zones = FeatureSetByName($datastore,"Service Territory",["*"],true)
+    var intersectingZones = Intersects(zones,Geometry($feature))
+    var matchedZone = First(intersectingZones)
+    var prefix = IIF(IsEmpty(matchedZone), null, matchedZone.AssetIDPrefix);
+
+        //INDEX INFO
+    var fullfeatureset = Getfeatureset($feature);
+    var featuresinshed = Intersects(fullfeatureset, matchedzone)
+    var countpoints = Count(featuresinshed)
+    var index = Sum((countpoints)+1)
+
+        //ASSETID INFO
+
+    return iif(IsEmpty($Feature["assetid"]),"ERROR","TREAT-" + prefix + "-" + index)
+    
+    } else if ($editContext.editType == "UPDATE") {
+        //code if the edit is an update
+    return $feature.assetid
+    } else if ($editContext.editType == "DELETE") {
+        //code if the edit is a delete 
+    return $feature.assetid
+    } else if ($editContext.editType == "NA") {
+        //code when edit type is not applicable, for example batch calculation or validation rules
+    return $feature.assetid
+    }
 
 # Vault
 ## Vault-Sewershed-Prefix
@@ -314,6 +430,35 @@
     return $feature.idindex
     }
 ## Vault-AssetID
+### Code Snippet:
+    if ($editContext.editType == "INSERT") {
+        //code if the edit is an insert
+        //PREFIX INFO
+    var zones = FeatureSetByName($datastore,"Service Territory",["*"],true)
+    var intersectingZones = Intersects(zones,Geometry($feature))
+    var matchedZone = First(intersectingZones)
+    var prefix = IIF(IsEmpty(matchedZone), null, matchedZone.AssetIDPrefix);
+
+        //INDEX INFO
+    var fullfeatureset = Getfeatureset($feature);
+    var featuresinshed = Intersects(fullfeatureset, matchedzone)
+    var countpoints = Count(featuresinshed)
+    var index = Sum((countpoints)+1)
+
+        //ASSETID INFO
+
+    return iif(IsEmpty($Feature["assetid"]),"ERROR","VT-" + prefix + "-" + index)
+    
+    } else if ($editContext.editType == "UPDATE") {
+        //code if the edit is an update
+    return $feature.assetid
+    } else if ($editContext.editType == "DELETE") {
+        //code if the edit is a delete 
+    return $feature.assetid
+    } else if ($editContext.editType == "NA") {
+        //code when edit type is not applicable, for example batch calculation or validation rules
+    return $feature.assetid
+    }
 
 # Cleanout
 ## Cleanout-Sewershed-Prefix
@@ -362,6 +507,35 @@
     return $feature.idindex
     }
 ## Cleanout-AssetID
+### Code Snippet:
+    if ($editContext.editType == "INSERT") {
+        //code if the edit is an insert
+        //PREFIX INFO
+    var zones = FeatureSetByName($datastore,"Service Territory",["*"],true)
+    var intersectingZones = Intersects(zones,Geometry($feature))
+    var matchedZone = First(intersectingZones)
+    var prefix = IIF(IsEmpty(matchedZone), null, matchedZone.AssetIDPrefix);
+
+        //INDEX INFO
+    var fullfeatureset = Getfeatureset($feature);
+    var featuresinshed = Intersects(fullfeatureset, matchedzone)
+    var countpoints = Count(featuresinshed)
+    var index = Sum((countpoints)+1)
+
+        //ASSETID INFO
+
+    return iif(IsEmpty($Feature["assetid"]),"ERROR","CO-" + prefix + "-" + index)
+    
+    } else if ($editContext.editType == "UPDATE") {
+        //code if the edit is an update
+    return $feature.assetid
+    } else if ($editContext.editType == "DELETE") {
+        //code if the edit is a delete 
+    return $feature.assetid
+    } else if ($editContext.editType == "NA") {
+        //code when edit type is not applicable, for example batch calculation or validation rules
+    return $feature.assetid
+    }
 
 # Backflow Preventer
 ## Backflow Preventer-Sewershed-Prefix
@@ -410,6 +584,35 @@
     return $feature.idindex
     }
 ## Backflow Preventer-AssetID
+### Code Snippet:
+    if ($editContext.editType == "INSERT") {
+        //code if the edit is an insert
+        //PREFIX INFO
+    var zones = FeatureSetByName($datastore,"Service Territory",["*"],true)
+    var intersectingZones = Intersects(zones,Geometry($feature))
+    var matchedZone = First(intersectingZones)
+    var prefix = IIF(IsEmpty(matchedZone), null, matchedZone.AssetIDPrefix);
+
+        //INDEX INFO
+    var fullfeatureset = Getfeatureset($feature);
+    var featuresinshed = Intersects(fullfeatureset, matchedzone)
+    var countpoints = Count(featuresinshed)
+    var index = Sum((countpoints)+1)
+
+        //ASSETID INFO
+
+    return iif(IsEmpty($Feature["assetid"]),"ERROR","BFP-" + prefix + "-" + index)
+    
+    } else if ($editContext.editType == "UPDATE") {
+        //code if the edit is an update
+    return $feature.assetid
+    } else if ($editContext.editType == "DELETE") {
+        //code if the edit is a delete 
+    return $feature.assetid
+    } else if ($editContext.editType == "NA") {
+        //code when edit type is not applicable, for example batch calculation or validation rules
+    return $feature.assetid
+    }
 
 # Grease Trap
 ## Grease Trap-Sewershed-Prefix
@@ -458,6 +661,35 @@
     return $feature.idindex
     }
 ## Grease Trap-AssetID
+### Code Snippet:
+    if ($editContext.editType == "INSERT") {
+        //code if the edit is an insert
+        //PREFIX INFO
+    var zones = FeatureSetByName($datastore,"Service Territory",["*"],true)
+    var intersectingZones = Intersects(zones,Geometry($feature))
+    var matchedZone = First(intersectingZones)
+    var prefix = IIF(IsEmpty(matchedZone), null, matchedZone.AssetIDPrefix);
+
+        //INDEX INFO
+    var fullfeatureset = Getfeatureset($feature);
+    var featuresinshed = Intersects(fullfeatureset, matchedzone)
+    var countpoints = Count(featuresinshed)
+    var index = Sum((countpoints)+1)
+
+        //ASSETID INFO
+
+    return iif(IsEmpty($Feature["assetid"]),"ERROR","GT-" + prefix + "-" + index)
+    
+    } else if ($editContext.editType == "UPDATE") {
+        //code if the edit is an update
+    return $feature.assetid
+    } else if ($editContext.editType == "DELETE") {
+        //code if the edit is a delete 
+    return $feature.assetid
+    } else if ($editContext.editType == "NA") {
+        //code when edit type is not applicable, for example batch calculation or validation rules
+    return $feature.assetid
+    }
 
 # Controllable Valve
 ## Controllable Valve-Sewershed-Prefix
@@ -506,6 +738,35 @@
     return $feature.idindex
     }
 ## Controllable Valve-AssetID
+### Code Snippet:
+    if ($editContext.editType == "INSERT") {
+        //code if the edit is an insert
+        //PREFIX INFO
+    var zones = FeatureSetByName($datastore,"Service Territory",["*"],true)
+    var intersectingZones = Intersects(zones,Geometry($feature))
+    var matchedZone = First(intersectingZones)
+    var prefix = IIF(IsEmpty(matchedZone), null, matchedZone.AssetIDPrefix);
+
+        //INDEX INFO
+    var fullfeatureset = Getfeatureset($feature);
+    var featuresinshed = Intersects(fullfeatureset, matchedzone)
+    var countpoints = Count(featuresinshed)
+    var index = Sum((countpoints)+1)
+
+        //ASSETID INFO
+
+    return iif(IsEmpty($Feature["assetid"]),"ERROR","CVAL-" + prefix + "-" + index)
+    
+    } else if ($editContext.editType == "UPDATE") {
+        //code if the edit is an update
+    return $feature.assetid
+    } else if ($editContext.editType == "DELETE") {
+        //code if the edit is a delete 
+    return $feature.assetid
+    } else if ($editContext.editType == "NA") {
+        //code when edit type is not applicable, for example batch calculation or validation rules
+    return $feature.assetid
+    }
 
 # Relief Valve
 ## Relief Valve-Sewershed-Prefix
@@ -554,6 +815,35 @@
     return $feature.idindex
     }
 ## Relief Valve-AssetID
+### Code Snippet:
+    if ($editContext.editType == "INSERT") {
+        //code if the edit is an insert
+        //PREFIX INFO
+    var zones = FeatureSetByName($datastore,"Service Territory",["*"],true)
+    var intersectingZones = Intersects(zones,Geometry($feature))
+    var matchedZone = First(intersectingZones)
+    var prefix = IIF(IsEmpty(matchedZone), null, matchedZone.AssetIDPrefix);
+
+        //INDEX INFO
+    var fullfeatureset = Getfeatureset($feature);
+    var featuresinshed = Intersects(fullfeatureset, matchedzone)
+    var countpoints = Count(featuresinshed)
+    var index = Sum((countpoints)+1)
+
+        //ASSETID INFO
+
+    return iif(IsEmpty($Feature["assetid"]),"ERROR","RVAL-" + prefix + "-" + index)
+    
+    } else if ($editContext.editType == "UPDATE") {
+        //code if the edit is an update
+    return $feature.assetid
+    } else if ($editContext.editType == "DELETE") {
+        //code if the edit is a delete 
+    return $feature.assetid
+    } else if ($editContext.editType == "NA") {
+        //code when edit type is not applicable, for example batch calculation or validation rules
+    return $feature.assetid
+    }
 
 # Meter
 ## Meter-Sewershed-Prefix
@@ -602,6 +892,35 @@
     return $feature.idindex
     }
 ## Meter-AssetID
+### Code Snippet:
+    if ($editContext.editType == "INSERT") {
+        //code if the edit is an insert
+        //PREFIX INFO
+    var zones = FeatureSetByName($datastore,"Service Territory",["*"],true)
+    var intersectingZones = Intersects(zones,Geometry($feature))
+    var matchedZone = First(intersectingZones)
+    var prefix = IIF(IsEmpty(matchedZone), null, matchedZone.AssetIDPrefix);
+
+        //INDEX INFO
+    var fullfeatureset = Getfeatureset($feature);
+    var featuresinshed = Intersects(fullfeatureset, matchedzone)
+    var countpoints = Count(featuresinshed)
+    var index = Sum((countpoints)+1)
+
+        //ASSETID INFO
+
+    return iif(IsEmpty($Feature["assetid"]),"ERROR","MTR-" + prefix + "-" + index)
+    
+    } else if ($editContext.editType == "UPDATE") {
+        //code if the edit is an update
+    return $feature.assetid
+    } else if ($editContext.editType == "DELETE") {
+        //code if the edit is a delete 
+    return $feature.assetid
+    } else if ($editContext.editType == "NA") {
+        //code when edit type is not applicable, for example batch calculation or validation rules
+    return $feature.assetid
+    }
 
 # Fitting
 ## Fitting-Sewershed-Prefix
@@ -650,6 +969,35 @@
     return $feature.idindex
     }
 ## Fitting-AssetID
+### Code Snippet:
+    if ($editContext.editType == "INSERT") {
+        //code if the edit is an insert
+        //PREFIX INFO
+    var zones = FeatureSetByName($datastore,"Service Territory",["*"],true)
+    var intersectingZones = Intersects(zones,Geometry($feature))
+    var matchedZone = First(intersectingZones)
+    var prefix = IIF(IsEmpty(matchedZone), null, matchedZone.AssetIDPrefix);
+
+        //INDEX INFO
+    var fullfeatureset = Getfeatureset($feature);
+    var featuresinshed = Intersects(fullfeatureset, matchedzone)
+    var countpoints = Count(featuresinshed)
+    var index = Sum((countpoints)+1)
+
+        //ASSETID INFO
+
+    return iif(IsEmpty($Feature["assetid"]),"ERROR","FIT-" + prefix + "-" + index)
+    
+    } else if ($editContext.editType == "UPDATE") {
+        //code if the edit is an update
+    return $feature.assetid
+    } else if ($editContext.editType == "DELETE") {
+        //code if the edit is a delete 
+    return $feature.assetid
+    } else if ($editContext.editType == "NA") {
+        //code when edit type is not applicable, for example batch calculation or validation rules
+    return $feature.assetid
+    }
 
 # Discharge
 ## Discharge-Sewershed-Prefix
@@ -698,6 +1046,35 @@
     return $feature.idindex
     }
 ## Discharge-AssetID
+### Code Snippet:
+    if ($editContext.editType == "INSERT") {
+        //code if the edit is an insert
+        //PREFIX INFO
+    var zones = FeatureSetByName($datastore,"Service Territory",["*"],true)
+    var intersectingZones = Intersects(zones,Geometry($feature))
+    var matchedZone = First(intersectingZones)
+    var prefix = IIF(IsEmpty(matchedZone), null, matchedZone.AssetIDPrefix);
+
+        //INDEX INFO
+    var fullfeatureset = Getfeatureset($feature);
+    var featuresinshed = Intersects(fullfeatureset, matchedzone)
+    var countpoints = Count(featuresinshed)
+    var index = Sum((countpoints)+1)
+
+        //ASSETID INFO
+
+    return iif(IsEmpty($Feature["assetid"]),"ERROR","DIS-" + prefix + "-" + index)
+    
+    } else if ($editContext.editType == "UPDATE") {
+        //code if the edit is an update
+    return $feature.assetid
+    } else if ($editContext.editType == "DELETE") {
+        //code if the edit is a delete 
+    return $feature.assetid
+    } else if ($editContext.editType == "NA") {
+        //code when edit type is not applicable, for example batch calculation or validation rules
+    return $feature.assetid
+    }
 
 # Sewer Gravity Main
 ## Sewer Gravity Main-Sewershed-Prefix
